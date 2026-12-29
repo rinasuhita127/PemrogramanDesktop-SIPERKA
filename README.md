@@ -53,7 +53,7 @@ python main.py
 ```
 File database `database/siperka.db` dibuat otomatis pada saat pertama kali aplikasi dijalankan, lengkap dengan akun awal dan beberapa ruangan contoh.
 
-# Akun awal
+## Akun awal
 
 | Role | Username | Password |
 |---|---|---|
