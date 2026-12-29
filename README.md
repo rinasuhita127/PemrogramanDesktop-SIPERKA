@@ -105,6 +105,7 @@ Setiap keputusan Admin dicatat pada kolom `id_admin`.
 
 ## Struktur Project
 
+```
 SIPERKA/
 ├── source_code/
 │   ├── main.py
@@ -127,6 +128,7 @@ SIPERKA/
 │       └── laporan.py
 └── database/
     └── siperka.db
+```
 
 ## Membuat File .exe (Windows)
  
